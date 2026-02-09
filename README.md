@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## About
 
-## Getting Started
+Hi! I'm Marcos, this is my personal portfolio website, created from scratch on Next.js. It features some of my latest projects, mainly those related to Web Design, App Design & Graphic Design.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Light & Dark Mode Selector: on the top left corner of the screen.
+- Project List with filters: use the filters as you desire to find the project that better suits your research. The list is capped at 4 items, if it goes above this number, a "show more" button will appear. Click it to show all the projects that fit the filter list.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Created with [Next.js](https://nextjs.org/)
+- [React](https://react.dev/) & [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Motion](https://motion.dev/) for complex animations
+- All the icons come from [lucide.dev](https://lucide.dev/icons/)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+No Generative AI was used in this project.
 
-## Learn More
+## Project Structure
+- Components: all the different components used in the project. Expect future rearrangements to optimize the structure.
+- Data: all the data needed to make some components work, specially the 'projectList.tsx' component.
+- Hooks: 'useTheme.tsx' is the only custom hook made, created to change the theme of the page.
 
-To learn more about Next.js, take a look at the following resources:
+## Contact
+- You can contact me at: marcos.moreno.11.98@gmail.com. I am always open to work.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT License.
