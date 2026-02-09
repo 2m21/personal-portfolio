@@ -1,0 +1,17 @@
+import "../globals.css";
+import { motion } from "motion/react"
+import InteractiveIcon from "./interactiveIcon";
+
+export default function MainButton(props: any) {
+
+    return (
+        <motion.button
+            className='button-main'
+            whileHover={{ y: -2 }}
+            whileTap={{ scale: 0.9 }}
+            >
+                <p className="make-dark-text-inverse">{props.text}</p>
+                <InteractiveIcon inverse={false} theme={props.theme} type={props.icon} small={false}/>
+        </motion.button>
+    );
+}
