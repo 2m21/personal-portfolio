@@ -1,9 +1,10 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=TASA+Orbiter:wght@400..800&display=swap');
 
 :root {
   font-size: 16px;
   font-weight: 500;
-  font-family: 'TASA Orbiter', Inter, Helvetica, Arial, sans-serif;
+  font-family: 'TASA Orbiter', Helvetica, Arial, sans-serif;
 
   width: 100%;
   margin: 0;

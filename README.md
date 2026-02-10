@@ -13,6 +13,7 @@ Hi! I'm Marcos, this is my personal portfolio website, created from scratch on N
 - [React](https://react.dev/) & [TypeScript](https://www.typescriptlang.org/)
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Motion](https://motion.dev/) for complex animations
+- [Lenis](https://www.lenis.dev/) for smooth scroll
 - All the icons come from [lucide.dev](https://lucide.dev/icons/)
 
 No Generative AI was used in this project.
