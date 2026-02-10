@@ -11,7 +11,8 @@ import ProjectTitle from './projectTitle'
 export default function Projects(props: any) {
 
     //List of filters to, later on, make the list of projects
-    const [activeFilters, setActiveFilters] = useState([]);
+    const [activeFilters, setActiveFilters] = useState<string[]>([]);
+
     const toggleFilter = (filterName: string) => {
         setActiveFilters(prevFilters  => {
             if(prevFilters.includes(filterName)) {

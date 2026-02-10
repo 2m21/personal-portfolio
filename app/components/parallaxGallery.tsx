@@ -1,6 +1,8 @@
-import { motion, useScroll, useTransform } from "motion/react"
+import { motion, useScroll, useTransform, MotionValue } from "motion/react"
 import { useRef } from 'react'
 
+
+//Images to display: change this part
 const images : string[] = [
     'parallax-arangino.jpg',
     'parallax-cds-1.jpg',
@@ -13,9 +15,14 @@ const images : string[] = [
     'parallax-superlinda.jpg'
 ];
 
-const Column = ({images, y = 0}) => {
+interface ColumnProps {
+    images: string[];
+    y?: MotionValue<number>;
+}
+
+const Column = ({ images, y }: ColumnProps) => {
     return (
-        <motion.div style={{y}} className='parallax-column'>
+        <motion.div style={{ y }} className='parallax-column'>
             {
                 images.map((src, index) => {
                     return <div className='parallax-img-container' key={index}>
@@ -49,7 +56,6 @@ function ParallaxGallery() {
             </div>
         </main>
     )
-
 }
 
 export default ParallaxGallery;

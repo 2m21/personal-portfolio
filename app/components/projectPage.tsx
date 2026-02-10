@@ -25,7 +25,7 @@ export default function ProjectPage(project: any) {
             animate={{ opacity: 1, y: 0}}>
                 <div className="flex flex-col flex-1">
                     <div className="flex-1 overflow-hidden border-b">
-                        <img className="w-[100%] h-[100%] object-cover" src={project.shots[currentNumber]}/>
+                        <img className="w-full h-full object-cover" src={project.shots[currentNumber]}/>
                     </div>
                     <div className="flex flex-row items-center pl-4 pr-2 py-2 justify-between border-b md:border-none">
                         <div className="project-data gap-2">

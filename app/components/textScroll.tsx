@@ -1,12 +1,21 @@
 'use client'
 import { useRef } from "react"
 import { motion } from "motion/react"
-import { useScroll, useTransform } from "motion/react"
+import { useScroll, useTransform, MotionValue } from "motion/react"
 
-export default function TextScroll({value}) {
+interface TextScrollProps {
+    value: string;
+}
+
+interface WordProps {
+    children: any;
+    range: number[];
+    progress: MotionValue<number>;
+}
+
+export default function TextScroll({value}: TextScrollProps) {
 
     const element = useRef(null);
-    const container = useRef(null);
     const words = value.split(" ");
 
     const { scrollYProgress } = useScroll({
@@ -29,7 +38,7 @@ export default function TextScroll({value}) {
     )
 }
 
-const Word = ({children, range, progress}) => {
+const Word = ({children, range, progress}: WordProps) => {
     const textOpacity = useTransform(progress, range, [0, 1]);
     return (
         <span className="relative">
