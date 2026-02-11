@@ -11,7 +11,7 @@ export default function SecondaryButton(props: any) {
             whileTap={{ scale: 0.9 }}
             >
                 <p className="make-dark-text">{props.text}</p>
-                <InteractiveIcon inverse={true} theme={props.theme} type={props.icon} small={true}/>
+                <InteractiveIcon inverse={true} rounded={false} theme={props.theme} type={props.icon} small={true}/>
         </motion.button>
     );
 }

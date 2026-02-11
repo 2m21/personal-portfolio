@@ -1,5 +1,5 @@
 import { motion } from "motion/react"
-import { ArrowRight, ArrowLeft, X, ArrowUpRight, ArrowUp, ArrowDown, ChevronsLeftRightEllipsis, Sun, Moon } from 'lucide-react'
+import { ArrowRight, ArrowLeft, X, ArrowUpRight, ArrowUp, ArrowDown, ChevronsLeftRightEllipsis, Sun, Moon, Star } from 'lucide-react'
 
 function InteractiveIcon(props :any) {
 
@@ -9,10 +9,21 @@ function InteractiveIcon(props :any) {
     const smallSize : string = '12';
     const mediumSize : string = '16';
 
+    function selectClass() {
+        if (props.inverse === true && props.rounded === true){
+            return "rounded-icon-inverse";
+        } else if (props.inverse === false && props.rounded === true){
+            return "rounded-icon";
+        } else if (props.inverse === false && props.rounded === false){
+            return "squared-icon";
+        } else if (props.inverse === true && props.rounded === false){
+            return "squared-icon-inverse";
+        }
+    }
 
     return (
         <motion.div
-        className={props.inverse === false ? "squared-icon" : "squared-icon-inverse"}
+        className={selectClass()}
         whileHover={{ y: -3 }}
         whileTap={{ scale: 0.9 }}
         >
@@ -50,6 +61,10 @@ function InteractiveIcon(props :any) {
             }
             {props.type === 'Moon' && (
                 <Moon size={props.small ? smallSize : mediumSize} color={props.theme ? mainColorDark : mainColorLight}/>
+            )
+            }
+            {props.type === 'Star' && (
+                <Star size={props.small ? smallSize : mediumSize} color={props.theme ? mainColorDark : mainColorLight}/>
             )
             }
         </motion.div>

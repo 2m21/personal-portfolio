@@ -3,6 +3,7 @@ import { useState } from "react";
 import "../globals.css";
 import SecondaryButton from "./secondaryButton";
 import { Frame, Hash, Info, Files, Star } from "lucide-react";
+import InteractiveBadge from "./interactiveBadge";
 
 export default function ProjectPage(project: any) {
 
@@ -27,6 +28,9 @@ export default function ProjectPage(project: any) {
                     <div className="flex-1 overflow-hidden border-b">
                         <img className="w-full h-full object-cover" src={project.shots[currentNumber]}/>
                     </div>
+                    <div className="flex flex-row w-full items-center px-4 py-2 justify-start background-dark">
+                        <p className="make-text-inverse text-small">{project.shotsDescription[currentNumber]}</p>
+                    </div>
                     <div className="flex flex-row items-center pl-4 pr-2 py-2 justify-between border-b md:border-none">
                         <div className="project-data gap-2">
                             <Files size="14" color={project.theme ? grayColorDark : grayColorLight}/>
@@ -47,10 +51,7 @@ export default function ProjectPage(project: any) {
                         <div className="flex flex-row gap-2 items-center">
                             <h3 className="font-bold">{project.name}</h3>
                             {project.choice && (
-                                <div className="project-choice">
-                                    <Star size="14" color={project.theme ? mainColorDark : mainColorLight}/>
-                                    <p>Author's Choice</p>
-                                </div>
+                                <InteractiveBadge theme={project.theme} text="Author's Choice"/>
                             )}
                             <p className="project-data">{project.data}</p>
                         </div>

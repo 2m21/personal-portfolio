@@ -23,6 +23,11 @@ export default function Projects(props: any) {
         });
     };
 
+    /*
+                        whileTap={{ scale: 0.95 }}
+                        whileHover={{ y: -2 }}
+    */
+
     //List of filtered projects depending on the filter list
     const filteredProjects = projectData.filter(project => 
         activeFilters.every(filter => project.filters.includes(filter))
@@ -45,16 +50,14 @@ export default function Projects(props: any) {
                 {filtersList.map((filter: string, key: number) => {
                     const isActive : boolean = activeFilters.includes(filter);
                     return (
-                        <motion.div
+                        <div
                         key={key}
-                        whileTap={{ scale: 0.95 }}
-                        whileHover={{ y: -2 }}
                         onClick={() => toggleFilter(filter)} className={isActive ? "badge-active" : "badge-default"}>
                             {filter}
                             {isActive && (
-                                <InteractiveIcon theme={props.theme} type='X' small={true}/>
+                                <InteractiveIcon theme={props.theme} inverse={false} rounded={true} type='X' small={true}/>
                             )}
-                        </motion.div>
+                        </div>
                     )
                 })}
                 </div>
@@ -64,9 +67,9 @@ export default function Projects(props: any) {
             </div>
             <div className="flex flex-col mt-4 gap-3 justify-start items-start flex-1">
                 {filteredProjects.length > 4 && reduceProjects === true ? reducedProjectList.map((project, index) => (
-                    <ProjectMaker theme={props.theme} key = {index} name={project.name} description={project.description} data={project.data} filters={project.filters} img={project.img} info={project.info} shots={project.shots} programs={project.programs} choice={project.choice}/>
+                    <ProjectMaker theme={props.theme} key = {index} name={project.name} description={project.description} data={project.data} filters={project.filters} img={project.img} info={project.info} shots={project.shots} programs={project.programs} choice={project.choice} shotsDescription={project.shotsDescription}/>
                 )) : filteredProjects.map((project, index) => (
-                    <ProjectMaker theme={props.theme} key = {index} name={project.name} description={project.description} data={project.data} filters={project.filters} img={project.img} info={project.info} shots={project.shots} programs={project.programs} choice={project.choice}/>
+                    <ProjectMaker theme={props.theme} key = {index} name={project.name} description={project.description} data={project.data} filters={project.filters} img={project.img} info={project.info} shots={project.shots} programs={project.programs} choice={project.choice} shotsDescription={project.shotsDescription}/>
                 ))}
                 {filteredProjects.length > 4 && (
                     <div className="pt-2" onClick={() => setReduceProjects(set => !set)}>

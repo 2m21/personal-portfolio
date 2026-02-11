@@ -5,6 +5,7 @@ import InteractiveIcon from "./interactiveIcon";
 import ProjectPage from "./projectPage";
 import "../globals.css";
 import { Star } from "lucide-react";
+import InteractiveBadge from "./interactiveBadge";
 
 function ProjectMaker(project : any) {
 
@@ -38,10 +39,7 @@ function ProjectMaker(project : any) {
                     </div>
                     <div className="flex flex-row gap-2 items-center">
                         {project.choice && (
-                                <div className="project-choice">
-                                    <Star size="14" color={project.theme ? mainColorDark : mainColorLight}/>
-                                    <p>Author's Choice</p>
-                                </div>
+                                <InteractiveBadge theme={project.theme} text="Author's Choice"/>
                             )}
                         <p className='project-data'>{project.data}</p>  
                     </div>      
@@ -62,8 +60,8 @@ function ProjectMaker(project : any) {
                         className="project-viewer"
                         initial={{ opacity: 0.8, y: 14}}
                         animate={{ opacity: 1, y: 0}}>
-                            <ProjectPage theme={project.theme} name={project.name} description={project.description} info={project.info} data={project.data} filters={project.filters} shots={project.shots} programs={project.programs} choice={project.choice}/>
-                            <div className="cursor-pointer absolute top-1 right-1" onClick={() => setIsVisible(false)}><InteractiveIcon theme={project.theme} type='X' small={false}/></div>
+                            <ProjectPage theme={project.theme} name={project.name} description={project.description} info={project.info} data={project.data} filters={project.filters} shots={project.shots} programs={project.programs} choice={project.choice} shotsDescription={project.shotsDescription}/>
+                            <div className="cursor-pointer absolute top-1 right-1" onClick={() => setIsVisible(false)}><InteractiveIcon theme={project.theme} inverse={true} rounded={false} type='X' small={false}/></div>
                     </motion.div>
                     <div data-lenis-prevent className="backdrop" onClick={() => setIsVisible(false)}></div>
                 </>

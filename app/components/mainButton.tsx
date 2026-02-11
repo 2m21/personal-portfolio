@@ -11,7 +11,7 @@ export default function MainButton(props: any) {
             whileTap={{ scale: 0.9 }}
             >
                 <p className="make-dark-text-inverse">{props.text}</p>
-                <InteractiveIcon inverse={false} theme={props.theme} type={props.icon} small={false}/>
+                <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type={props.icon} small={false}/>
         </motion.button>
     );
 }

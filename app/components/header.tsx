@@ -19,7 +19,7 @@ function Header (props: any) {
       <header>
         <div className="flex flex-row justify-between background-dark w-full">
           <div className="flex flex-1 items-center justify-start px-4">
-            <div className='header-switch'>
+            <div className='h-full flex flex-row items-center gap-2 pr-3'>
               <div onClick={props.toggleLight}>
                 <SwitchModeIcon inverse={props.theme} theme={props.theme} type='Sun'/>
               </div>

@@ -1,6 +1,5 @@
 import "../globals.css";
 import { motion } from "motion/react"
-import InteractiveIcon from "./interactiveIcon";
 
 export default function TertiaryButton(props: any) {
 
