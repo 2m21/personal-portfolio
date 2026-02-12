@@ -537,16 +537,19 @@ header {
   flex-direction: column;
   height: fit-content;
   width: 100%;
+  overflow: hidden;
 
   background-color: var(--gray-50);
   border: 1px solid var(--gray-200);
+  border-radius: none;
   
   cursor: pointer;
-  transition: box-shadow 150ms ease-out;
+  transition: 75ms ease-out;
 }
 .project-main:hover {
   background-color: var(--gray-50);
   border: 1px solid var(--gray-950);
+  border-radius: var(--radius-large);
   box-shadow: 0px 3px 0px var(--gray-950);
 }
 .project-main:active {
@@ -813,6 +816,7 @@ header {
   justify-content: center;
 
   box-sizing: border-box;
+  border-top: 1px solid var(--gray-950);
 
   background-image: linear-gradient(55deg, var(--gray-50) 10%, var(--gray-100) 60%, var(--main-200) 80%, var(--main-400) 100%);
 }

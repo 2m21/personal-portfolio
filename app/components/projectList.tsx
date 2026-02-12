@@ -23,11 +23,6 @@ export default function Projects(props: any) {
         });
     };
 
-    /*
-                        whileTap={{ scale: 0.95 }}
-                        whileHover={{ y: -2 }}
-    */
-
     //List of filtered projects depending on the filter list
     const filteredProjects = projectData.filter(project => 
         activeFilters.every(filter => project.filters.includes(filter))
@@ -43,8 +38,8 @@ export default function Projects(props: any) {
     const filtersList = ['Web Design', 'Web Development', 'UX-UI Design', 'Mobile', 'Graphic Design', 'Animation', 'Branding'];
 
     return (
-        <div className="flex flex-col md:flex-row justify-start mx-[5%] mt-40 mb-4 gap-6 min-h-screen items-start">
-            <div className='w-full md:w-[30%]'>
+        <div className="flex flex-col md:flex-row justify-start mx-[3%] mt-40 mb-4 gap-[3vw] min-h-screen items-start">
+            <div className='w-full md:w-[35%]'>
                 <ProjectTitle/>
                 <div className="flex flex-row flex-wrap mb-4 gap-2 items-center">
                 {filtersList.map((filter: string, key: number) => {
@@ -61,7 +56,7 @@ export default function Projects(props: any) {
                     )
                 })}
                 </div>
-                <div className='flex flex-row items-center gap-1'>
+                <div className='flex flex-row w-full items-center justify-start gap-1'>
                     <p className='project-data'>{filteredProjects.length}{filteredProjects.length === 1 ? ' result' : ' results'}</p>
                 </div>
             </div>
