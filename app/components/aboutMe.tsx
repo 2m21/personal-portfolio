@@ -1,10 +1,39 @@
 import ProgramBadge from './programBadge'
+import ProjectTitle from './projectTitle'
 
 export default function AboutMe(props: any) {
 
     return (
         <div className="about" id="about">
-            <div className="h-fit w-full pb-10 px-[8vw]">
+            <ProjectTitle text="About"/>
+            <div className='flex flex-row gap-[4vw] h-[80vh] ml-[3vw] pr-[3vw] pb-[2vh] border-b'>
+                <div className='flex flex-col justify-between h-full w-[40vw]'>
+                    <img className='w-[8vw]' src="/about-gifs/web-design-icon.gif"/>
+                    <h3 className='text-h3'>I design & develop custom websites made from scratch in React & Next.js, oh and also a bunch of really cool tech & my creative skills.</h3>
+                </div>
+                <div className='flex-1 h-full relative overflow-hidden'>
+                    <img className='object-cover' src="/parallax-img/Parallax-Square-1.jpg"/>
+                </div>
+            </div>
+            <div className='flex flex-row gap-[4vw] h-[80vh] ml-[3vw] pr-[3vw] pb-[2vh] border-b'>
+                <div className='flex flex-col justify-between h-full w-[40vw]'>
+                    <img className='w-[8vw]' src="/about-gifs/web-design-icon.gif"/>
+                    <h3 className='text-h3'>I design & develop custom websites made from scratch in React & Next.js, oh and also a bunch of really cool tech & my creative skills.</h3>
+                </div>
+                <div className='flex-1 h-full relative overflow-hidden'>
+                    <img className='object-cover' src="/parallax-img/Parallax-Square-1.jpg"/>
+                </div>
+            </div>
+            <div className='flex flex-row gap-[4vw] h-[80vh] ml-[3vw] pr-[3vw] pb-[2vh] border-b'>
+                <div className='flex flex-col justify-between h-full w-[40vw]'>
+                    <img className='w-[8vw]' src="/about-gifs/web-design-icon.gif"/>
+                    <h3 className='text-h3'>I design & develop custom websites made from scratch in React & Next.js, oh and also a bunch of really cool tech & my creative skills.</h3>
+                </div>
+                <div className='flex-1 h-full relative overflow-hidden'>
+                    <img className='object-cover' src="/parallax-img/Parallax-Square-1.jpg"/>
+                </div>
+            </div>
+            <div className="h-fit w-full pb-10">
                 <div className='flex flex-col h-fit w-full gap-2 justify-stretch border border-dashed p-2'>
                     <div className="flex flex-row h-[70vh] gap-2">
                         <div className="flex flex-col w-full h-full">

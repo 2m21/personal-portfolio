@@ -119,7 +119,7 @@ function ParallaxGallery(props: any) {
                         return (
                         <div onClick={index === 0 ? () => setIsVisible1A(true) : () => setIsVisible1B(true)} className='flex w-full min-h-200 overflow-hidden relative border parallax-img-container' key={index}>
                             <div className="parallax-img-overlay">
-                                <SecondaryButton text="See Project" icon="ArrowUpRight" theme={props.theme}/>
+                                <SecondaryButton text="View Project" icon="ArrowUpRight" theme={props.theme}/>
                             </div>
                             <img className='object-cover w-full h-full' src={project.link} alt='image'/>
                         </div>
@@ -132,7 +132,7 @@ function ParallaxGallery(props: any) {
                     column2.map((project, index) => {
                         return <div onClick={index === 0 ? () => setIsVisible2A(true) : () => setIsVisible2B(true)} className='w-full min-h-112 overflow-hidden relative border parallax-img-container' key={index}>
                             <div className="parallax-img-overlay">
-                                <SecondaryButton text="See Project" icon="ArrowUpRight" theme={props.theme}/>
+                                <SecondaryButton text="View Project" icon="ArrowUpRight" theme={props.theme}/>
                             </div>
                             <img className='object-cover w-full h-full' src={project.link} alt='image'/>
                         </div>
@@ -144,7 +144,7 @@ function ParallaxGallery(props: any) {
                     column3.map((project, index) => {
                         return <div onClick={index === 0 ? () => setIsVisible3A(true) : () => setIsVisible3B(true)} className='w-full min-h-100 overflow-hidden relative border parallax-img-container' key={index}>
                             <div className="parallax-img-overlay">
-                                <SecondaryButton text="See Project" icon="ArrowUpRight" theme={props.theme}/>
+                                <SecondaryButton text="View Project" icon="ArrowUpRight" theme={props.theme}/>
                             </div>
                             <img className='object-cover w-full h-full' src={project.link} alt='image'/>
                         </div>
@@ -156,7 +156,7 @@ function ParallaxGallery(props: any) {
                     column4.map((project, index) => {
                         return <div onClick={index === 0 ? () => setIsVisible4A(true) : () => setIsVisible4B(true)} className='w-full min-h-112 overflow-hidden relative border parallax-img-container' key={index}>
                             <div className="parallax-img-overlay">
-                                <SecondaryButton text="See Project" icon="ArrowUpRight" theme={props.theme}/>
+                                <SecondaryButton text="View Project" icon="ArrowUpRight" theme={props.theme}/>
                             </div>
                             <img className='object-cover w-full h-full' src={project.link} alt='image'/>
                         </div>
@@ -168,7 +168,7 @@ function ParallaxGallery(props: any) {
                     column5.map((project, index) => {
                         return <div onClick={index === 0 ? () => setIsVisible5A(true) : () => setIsVisible5B(true)} className='flex w-full min-h-200 overflow-hidden relative border parallax-img-container' key={index}>
                             <div className="parallax-img-overlay">
-                                <SecondaryButton text="See Project" icon="ArrowUpRight" theme={props.theme}/>
+                                <SecondaryButton text="View Project" icon="ArrowUpRight" theme={props.theme}/>
                             </div>
                             <img className='object-cover w-full h-full' src={project.link} alt='image'/>
                         </div>

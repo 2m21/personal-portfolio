@@ -1,9 +1,9 @@
-export default function ProjectTitle() {
+export default function ProjectTitle(props : any) {
 
     return (
-        <div className='flex flex-col gap-3 mb-5 items-start'>
-            <h2 className='text-h1 font-extrabold leading-none'>Latest projects</h2>
-            <p className='make-text-gray'>Feel free to filter the list to find the project you're interested in.</p>
+        <div className='flex flex-col gap-3 pl-[3vw] py-[4vh] items-start]'>
+            <h2 className='text-h1 font-extrabold leading-none'>{ props.text }</h2>
+            <div className='flex w-full h-[0.2vh] bg-[var(--gray-950)] my-1'></div>
         </div>
     )
 }

@@ -26,8 +26,9 @@ function ProjectMaker(project : any) {
             <motion.div
             className='project-main'
             onClick={() => setIsVisible(prev => !prev)}
-            transition={{ duration: 0.1, type:'spring', stiffness: 400, damping: 30 }}
-            whileHover={{ y: -3 }}
+            transition={{ duration: 0.05, type:'spring', stiffness: 400, damping: 30 }}
+            whileHover={{ x: -10 }}
+            whileTap={{scale: 0.98}}
             initial={{ opacity: 0.8, y: -6}}
             animate={{ opacity: 1, y: 0 }}
             >

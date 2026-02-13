@@ -2,11 +2,13 @@ import { motion } from "motion/react"
 import { useState, useEffect } from "react";
 import InteractiveIcon from './interactiveIcon';
 import ProjectPage from './projectPage';
+import { Eye } from 'lucide-react'
+import { main } from "motion/react-client";
 
 function NewProjectToast(props :any) {
 
-    const mainColorLight : string = '#010923';
-    const mainColorDark : string = '#E6ECFE';
+    const mainColorLight : string = '#FFFCF0';
+    const mainColorDark : string = '#100F0F';
     const [isVisible, setIsVisible] = useState(true);
     const [isClicked, setIsClicked] = useState(false);
 
@@ -29,15 +31,21 @@ function NewProjectToast(props :any) {
             <motion.div
             className="project-pop-up"
             whileHover={{ y: -3 }}>
-                <div className="flex flex-row gap-2 py-2 pl-2 pr-3 items-center" onClick={handleClick}>
-                    <img className='project-pop-up-img' src={props.theme ? '/pop-up-new-dark.svg' : '/pop-up-new-light.svg'}/>
-                    <div>
-                        <p className='font-bold'>New Project Available!</p>
-                        <p>{props.name}</p>
-                    </div>
+                <div className="project-pop-up-hover-text" onClick={handleClick}>
+                    <p className="mono-italic-text text-xs make-dark-text">Click to view</p>
+                    <Eye size='16' color={props.theme ? mainColorLight : mainColorDark}/>
                 </div>
-                <div className="pt-1 pr-1 h-fit" onClick={()=> setIsVisible(false)}>
-                    <InteractiveIcon theme={props.theme} inverse={true} rounded={false} type='X' small={true}/>
+                <div className="flex flex-row z-991 relative bg-[var(--gray-50)] border border-[var(--gray-950)]">
+                    <div className="flex flex-row gap-2 py-2 pl-2 pr-3 items-center" onClick={handleClick}>
+                        <img className='project-pop-up-img' src={props.theme ? '/pop-up-new-dark.svg' : '/pop-up-new-light.svg'}/>
+                        <div>
+                            <p className='font-bold'>New Project Available!</p>
+                            <p>{props.name}</p>
+                        </div>
+                    </div>
+                    <div className="pt-1 pr-1 h-fit" onClick={()=> setIsVisible(false)}>
+                        <InteractiveIcon theme={props.theme} inverse={true} rounded={false} type='X' small={true}/>
+                    </div>
                 </div>
         </motion.div>
         )}

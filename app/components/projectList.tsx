@@ -38,9 +38,10 @@ export default function Projects(props: any) {
     const filtersList = ['Web Design', 'Web Development', 'UX-UI Design', 'Mobile', 'Graphic Design', 'Animation', 'Branding'];
 
     return (
-        <div className="flex flex-col md:flex-row justify-start mx-[3%] mt-40 mb-4 gap-[3vw] min-h-screen items-start">
-            <div className='w-full md:w-[35%]'>
-                <ProjectTitle/>
+    <div className='flex flex-col w-full mt-40 mb-4'>
+        <ProjectTitle text="Latest projects"/>
+        <div className="flex flex-col md:flex-row justify-start px-[3vw] gap-[2vw] min-h-screen items-start">
+            <div className='w-full md:w-[32%]'>
                 <div className="flex flex-row flex-wrap mb-4 gap-2 items-center">
                 {filtersList.map((filter: string, key: number) => {
                     const isActive : boolean = activeFilters.includes(filter);
@@ -60,7 +61,7 @@ export default function Projects(props: any) {
                     <p className='project-data'>{filteredProjects.length}{filteredProjects.length === 1 ? ' result' : ' results'}</p>
                 </div>
             </div>
-            <div className="flex flex-col mt-4 gap-3 justify-start items-start flex-1">
+            <div className="flex flex-col gap-3 justify-start items-start flex-1">
                 {filteredProjects.length > 4 && reduceProjects === true ? reducedProjectList.map((project, index) => (
                     <ProjectMaker theme={props.theme} key = {index} name={project.name} description={project.description} data={project.data} filters={project.filters} img={project.img} info={project.info} shots={project.shots} programs={project.programs} choice={project.choice} shotsDescription={project.shotsDescription}/>
                 )) : filteredProjects.map((project, index) => (
@@ -73,5 +74,6 @@ export default function Projects(props: any) {
                 )}
             </div>
         </div>
+    </div>
     );
 }
