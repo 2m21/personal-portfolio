@@ -11,6 +11,7 @@ import ParallaxGallery from './components/parallaxGallery';
 import AutoScrollBar from './components/autoScrollBar';
 import Footer from './components/footer';
 import Loader from './components/loader';
+import Services from './components/services';
 import TextScroll from './components/textScroll';
 import AboutMe from './components/aboutMe';
 
@@ -36,7 +37,7 @@ export default function Home() {
         <ParallaxGallery theme={isDarkTheme}/>
         <AutoScrollBar theme={isDarkTheme}/>
         <Projects theme={isDarkTheme}/>
-        <TextScroll value="Designed for +10 clients from all over the world, from Web Design & Development to Graphic Design, Animation, Packaging and much more..."/>
+        <Services/>
         <NewProjectToast theme={isDarkTheme} img={projectData[0].img} name={projectData[0].name} description={projectData[0].description} info={projectData[0].info} data={projectData[0].data} filters={projectData[0].filters} shots={projectData[0].shots} programs={projectData[0].programs} shotsDescription={projectData[0].shotsDescription}/>
         <Footer/>
       </main>
