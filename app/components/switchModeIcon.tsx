@@ -6,7 +6,6 @@ function SwitchModeIcon(props :any) {
     const mainColorLight : string = '#FFFCF0';
     const mainColorDark : string = '#100F0F';
 
-    const smallSize : string = '12';
     const mediumSize : string = '16';
 
 

@@ -115,6 +115,7 @@
   font-size: clamp(60px, 7vw, 112px);
   line-height: 1;
 }
+
 .title-special {
   font-weight: 400;
   color: var(--gray-800);
@@ -196,7 +197,6 @@
   box-shadow: 0px 3px 0px var(--main-600);
 }
 
-
 .button-secondary {
   display: flex;
   flex-direction: row;
@@ -269,31 +269,6 @@
 }
 .button-tertiary-inverse:hover {
   box-shadow: 0px 3px 0px var(--gray-50);
-}
-
-.button-main-header {
-  display: flex;
-  flex-direction: row;
-  width: fit-content;
-  height: fit-content;
-
-  background-color: var(--gray-50);
-  color: var(--gray-950);
-
-  align-items: center;
-  justify-content: center;
-
-  font-weight: 700;
-  font-size: var(--text-small);
-
-  padding: 12px;
-  gap: 12px;
-
-  cursor: pointer;
-  transition: box-shadow 150ms ease-out;
-}
-.button-main-header:hover {
-  box-shadow: 0px 3px 0px var(--gray-400);
 }
 
 .squared-icon {
@@ -389,30 +364,6 @@
   border-radius: var(--radius-large);
 }
 
-.button-primary {
-  display: flex;
-  flex-direction: row;
-  width: fit-content;
-  height: fit-content;
-
-  gap: 12px;
-
-  background-color: var(--main-50);
-  border: 1px solid var(--gray-300);
-
-  color: var(--gray-950);
-  font-weight: 600;
-  font-size: var(--text-small);
-
-  padding: 12px;
-
-  cursor: pointer;
-}
-.button-primary:hover {
-  background-color: var(--main-100);
-  border: 1px solid var(--gray-500);
-}
-
 .badge-default {
   display: inline-flex;
   width: fit-content;
@@ -471,48 +422,6 @@
 }
 .badge-active:active {
   transform: scale(0.95);
-}
-
-.titleBox {
-    height: 100vh;
-    padding: 0 2%;
-
-    margin: 12vh 0;
-
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    justify-content: center;
-    align-items: center;
-}
-
-.titleAndParagraphCenter {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-
-    margin-bottom: 24px;
-
-    align-items: center;
-    justify-content: center;
-}
-
-.keywordBox {
-    color: var(--gray-950);
-    display: inline-block;
-    padding: 0.1rem 0.4rem;
-    margin: 0px 1px;
-    border: 1px solid var(--gray-50);
-    border-radius: var(--radius-medium);
-    cursor: pointer;
-    transition: 150ms ease-out;
-}
-.keywordBox:hover {
-    border: 1px solid var(--gray-300);
-    transform: translateY(-1px);
-}
-.keywordBox:active {
-    transform:scale(0.97);
 }
 
 .project-main {
@@ -711,51 +620,6 @@
 
 .special-title-word {
   color: var(--main-500) !important;
-}
-
-.grid {
-  width: fit-content;
-  height: fit-content;
-  display: grid;
-  grid-template-columns: 4px auto 4px;
-  grid-template-rows: 4px auto 4px;
-
-  cursor: default;
-}
-
-.grid-center {
-  width: fit-content;
-  height: fit-content;
-
-  padding: 0.2rem 0.6rem;
-  font-size: var(--xs);
-  
-  color: var(--gray-950);
-  background-color: var(--gray-100);
-  border: 1px solid var(--gray-200);
-  border-style: dashed;
-
-  transition: 150ms;
-}
-
-.grid-top-left {
-  border-bottom: 1px solid var(--gray-200);
-  border-right: 1px solid var(--gray-200);
-}
-
-.grid-top-right {
-  border-bottom: 1px solid var(--gray-200);
-  border-left: 1px solid var(--gray-200);
-}
-
-.grid-bottom-left {
-  border-top: 1px solid var(--gray-200);
-  border-right: 1px solid var(--gray-200);
-}
-
-.grid-bottom-right {
-  border-top: 1px solid var(--gray-200);
-  border-left: 1px solid var(--gray-200);
 }
 
 .project-pop-up {
@@ -1059,6 +923,36 @@
 }
 .service-box-active:hover {
   border: 1px solid var(--gray-950);
+}
+
+@media (width < 48rem) {
+  .service-box {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 92vw;
+    height: fit-content;
+    border: 1px solid var(--gray-200);
+    transition: 100ms ease-out;
+    cursor: pointer;
+}
+.service-box:hover {
+  border: 1px solid var(--gray-950);
+}
+.service-box-active {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 92vw;
+  height: fit-content;
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius-large);
+  transition: 100ms ease-out;
+  cursor: pointer;
+}
+.service-box-active:hover {
+  border: 1px solid var(--gray-950);
+}
 }
 
 .service-title {

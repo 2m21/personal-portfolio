@@ -1,4 +1,4 @@
-export default function Footer(props: any) {
+export default function Footer() {
 
     const d = new Date();
     let year = d.getFullYear();

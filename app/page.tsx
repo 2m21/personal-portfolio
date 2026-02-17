@@ -12,8 +12,6 @@ import AutoScrollBar from './components/autoScrollBar';
 import Footer from './components/footer';
 import Loader from './components/loader';
 import Services from './components/services';
-import TextScroll from './components/textScroll';
-import AboutMe from './components/aboutMe';
 
 export default function Home() {
   

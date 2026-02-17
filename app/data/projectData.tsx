@@ -102,19 +102,6 @@ const fraschiniWebsitePr = new ProjectData (
     false,
 );
 
-const fraschiniBrandingPr = new ProjectData(
-    "Residence Fraschini's Branding",
-    'A modern look to go along with a new project.',
-    '·  2024',
-    ['Graphic Design', 'Branding'],
-    '/project-icon-fraschini.jpg',
-    'info',
-    ['imgs source'],
-    ["Desc"],
-    ["Illustrator"],
-    false,
-);
-
 const marinellaGraphicPr = new ProjectData(
     "La Marinella Loano",
     "One of Loano's most iconic places, revisited.",
@@ -141,4 +128,4 @@ const jabonariumGraphicPr = new ProjectData(
     false,
 );
 
-export const projectData = [ricchiaPr, naturallyPr, casaDaSuiteWebsitePr, aranginoDeliveryPr, fraschiniWebsitePr];
+export const projectData = [ricchiaPr, naturallyPr, aranginoDeliveryPr, casaDaSuiteWebsitePr, fraschiniWebsitePr];

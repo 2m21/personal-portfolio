@@ -4,13 +4,10 @@ import { useState, useEffect } from "react";
 import InteractiveIcon from "./interactiveIcon";
 import ProjectPage from "./projectPage";
 import "../globals.css";
-import { Star } from "lucide-react";
 import InteractiveBadge from "./interactiveBadge";
 
 function ProjectMaker(project : any) {
 
-    const mainColorLight : string = "#0542FA";
-    const mainColorDark : string = "#BEE31C";
     const [isVisible, setIsVisible] = useState(false);
 
     useEffect(() => {

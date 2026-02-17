@@ -2,11 +2,8 @@ import InteractiveIcon from './interactiveIcon';
 
 export default function AutoScrollBar(props: any) {
 
-    const mainColorLight : string = '#010923';
-    const mainColorDark : string = '#E6ECFE';
-
     return (
-    <main id='projects'>
+    <main>
         <div className="auto-scroll-bar">
             <ul>
                 <li>WEB DESIGN</li>

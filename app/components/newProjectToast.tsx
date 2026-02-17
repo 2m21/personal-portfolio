@@ -3,7 +3,6 @@ import { useState, useEffect } from "react";
 import InteractiveIcon from './interactiveIcon';
 import ProjectPage from './projectPage';
 import { Eye } from 'lucide-react'
-import { main } from "motion/react-client";
 
 function NewProjectToast(props :any) {
 

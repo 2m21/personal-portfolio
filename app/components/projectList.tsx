@@ -1,6 +1,5 @@
 'use client'
 import { useState } from 'react'
-import { motion } from "motion/react"
 import { projectData } from '../data/projectData'
 import ProjectMaker from './projectMaker'
 import "../globals.css";
@@ -38,7 +37,7 @@ export default function Projects(props: any) {
     const filtersList = ['Web Design', 'Web Development', 'UX-UI Design', 'Mobile', 'Graphic Design', 'Animation', 'Branding'];
 
     return (
-    <div className='flex flex-col w-full mt-40 mb-4'>
+    <div id='projects' className='flex flex-col w-full mt-40 mb-4'>
         <ProjectTitle text="Latest projects"/>
         <div className="flex flex-col md:flex-row justify-start px-[3vw] gap-[2vw] min-h-screen items-start">
             <div className='w-full md:w-[32%]'>

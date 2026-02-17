@@ -1,6 +1,6 @@
 import ProjectTitle from "./projectTitle"
 import {ArrowLeft, X, Eye, EyeOff} from 'lucide-react'
-import { useState, useRef } from 'react'
+import { useState, useEffect } from 'react'
 import { motion } from "motion/react"
 
 export default function Services() {
@@ -9,9 +9,31 @@ export default function Services() {
     const [isVisible2, setIsVisible2] = useState(false);
     const [isVisible3, setIsVisible3] = useState(false);
 
+    useEffect(() => {
+        if (isVisible1) {
+            setIsVisible2(false);
+            setIsVisible3(false);
+        }
+    }, [isVisible1]);
+
+        useEffect(() => {
+        if (isVisible2) {
+            setIsVisible1(false);
+            setIsVisible3(false);
+        }
+    }, [isVisible2]);
+
+        useEffect(() => {
+        if (isVisible3) {
+            setIsVisible1(false);
+            setIsVisible2(false);
+        }
+    }, [isVisible3]);
+
     return(
-        <div>
-            <div className="px-[3vw] pb-[3vw] flex flex-col items-start gap-10">
+        <div id="about" className="pt-[10vh] pb-[30vh]">
+            <ProjectTitle text="About"/>
+            <div className="px-[3vw] flex flex-col items-start gap-10">
                 <motion.div
                 id="service-box"
                 animate={isVisible1 ? "open" : "close"}
@@ -69,9 +91,10 @@ export default function Services() {
                         <div className="flex gap-2 flex-wrap w-full flex-1 items-center justify-start">
                             <p className="program-badge">React</p>
                             <p className="program-badge">Next.js</p>
-                            <p className="program-badge">Figma</p>
+                            <p className="program-badge">Git & GitHub</p>
                             <p className="program-badge">Wordpress</p>
                             <p className="program-badge">Wix Studio</p>
+                            <p className="program-badge">Magento</p>
                         </div>
                     </motion.div>
                 </motion.div>
@@ -128,12 +151,10 @@ export default function Services() {
                         opacity: {duration: 0.1, delay: 0},
                     }}
                     className="service-opener">
-                        <p className="text-h6 font-regular text-[var(--gray-700)] w-full md:w-[60%] pb-4">Designing & developing custom-made websites with React and Next.js, with a special care for animations and graphics.</p>
+                        <p className="text-h6 font-regular text-[var(--gray-700)] w-full md:w-[60%] pb-4">Following color, typography and structure rules to design graphics for both digital and physical supports.</p>
                         <div className="flex gap-2 flex-wrap w-full flex-1 items-center justify-start">
                             <p className="program-badge">Adobe Illustrator</p>
                             <p className="program-badge">Adobe Photoshop</p>
-                            <p className="program-badge">Adobe After Effects</p>
-                            <p className="program-badge">Rive</p>
                             <p className="program-badge">Adobe InDesign</p>
                         </div>
                     </motion.div>
@@ -155,7 +176,7 @@ export default function Services() {
                 whileTap={{scale: 0.99}}
                 className={isVisible3 ? "service-box-active" : "service-box"}>
                     <div id="service-title" className={isVisible3 ? "service-title-active" : "service-title"}>
-                        <h2 className="text-h3">Branding</h2>
+                        <h2 className="text-h3">Prototyping & Animation</h2>
                         <div id="service-title-arrow">
                             {!isVisible3 &&
                             <ArrowLeft size='24'/>
@@ -191,11 +212,11 @@ export default function Services() {
                         opacity: {duration: 0.1, delay: 0},
                     }}
                     className="service-opener">
-                        <p className="text-h6 font-regular text-[var(--gray-700)] w-full md:w-[60%] pb-4">Designing & developing custom-made websites with React and Next.js, with a special care for animations and graphics.</p>
+                        <p className="text-h6 font-regular text-[var(--gray-700)] w-full md:w-[60%] pb-4">Using the power of animation to fully transmit the idea of interactions.</p>
                         <div className="flex gap-2 flex-wrap w-full flex-1 items-center justify-start">
-                            <p className="program-badge">Adobe Illustrator</p>
-                            <p className="program-badge">Logos</p>
-                            <p className="program-badge">Color palettes</p>
+                            <p className="program-badge">Figma</p>
+                            <p className="program-badge">Adobe After Effects</p>
+                            <p className="program-badge">Rive</p>
                         </div>
                     </motion.div>
                 </motion.div>

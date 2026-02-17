@@ -2,7 +2,7 @@ import { motion } from "motion/react"
 import { useState } from "react";
 import "../globals.css";
 import SecondaryButton from "./secondaryButton";
-import { Frame, Hash, Info, Files, Star } from "lucide-react";
+import { Frame, Hash, Info, Files } from "lucide-react";
 import InteractiveBadge from "./interactiveBadge";
 
 export default function ProjectPage(project: any) {
@@ -38,7 +38,7 @@ export default function ProjectPage(project: any) {
                         </div>
                         <div className="flex flex-row gap-1.5">
                             <div onClick={reduceNumber}>
-                                <SecondaryButton theme={project.theme} text='Previous' icon='ArrowLeft'/>
+                                <SecondaryButton theme={project.theme} text='Previous' icon='ArrowLeft' inverse={true}/>
                             </div>
                                 <div onClick={increaseNumber}>
                                 <SecondaryButton theme={project.theme} text='Next' icon='ArrowRight'/>

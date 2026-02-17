@@ -1,6 +1,3 @@
-'use client'
-import { motion } from "motion/react"
-import { useState} from "react";
 import { Star } from 'lucide-react'
 import "../globals.css";
 
