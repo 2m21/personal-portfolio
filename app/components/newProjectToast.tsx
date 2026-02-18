@@ -17,12 +17,12 @@ function NewProjectToast(props :any) {
     }
 
     useEffect(() => {
-        if(isVisible === false) {
+        if(isClicked) {
             document.body.style.overflow = 'hidden';
-        } else {
-            document.body.style.overflow = 'unset';
+        } else if (!isClicked) {
+            document.body.style.overflow = 'auto';
         }
-    }, [isVisible]);
+    }, [isClicked]);
 
     return (
         <>
@@ -58,7 +58,7 @@ function NewProjectToast(props :any) {
                     <ProjectPage theme={props.theme} name={props.name} description={props.description} info={props.info} data={props.data} filters={props.filters} shots={props.shots} programs={props.programs} choice={props.choice} shotsDescription={props.shotsDescription}/>
                     <div className="cursor-pointer absolute top-1 right-1" onClick={() => setIsClicked(false)}><InteractiveIcon theme={props.theme} inverse={true} rounded={false} type='X' small={false}/></div>
             </motion.div>
-                <div data-lenis-prevent className="backdrop" onClick={() => setIsVisible(false)}></div>
+                <div data-lenis-prevent className="backdrop" onClick={() => setIsClicked(false)}></div>
             </>
         )}
         </>

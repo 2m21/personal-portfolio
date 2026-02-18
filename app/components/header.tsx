@@ -53,7 +53,7 @@ function Header (props: any) {
               <div onClick={props.toggleDark}>
                 <SwitchModeIcon inverse={!props.theme} theme={props.theme} type='Moon'/>
               </div>
-              <div id="switch-text" className="flex flex-row gap-2 items-center pl-2">
+              <div id="switch-text" className="hidden md:flex flex-row gap-2 items-center pl-2">
                 <ArrowLeft size='16' color={props.theme ? grayColorLight : grayColorDark}/>
                 <p className="make-text-light-gray text-small mono-italic-text font-bold">Change theme here</p>
               </div>

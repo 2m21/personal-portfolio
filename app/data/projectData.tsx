@@ -27,7 +27,7 @@ class ProjectData {
 const ricchiaPr = new ProjectData(
     'Ricchia',
     'Giving a stronger identify by redesining the website.',
-    '·  2025',
+    '2025',
     ['Web Design', 'Web Development', 'UX-UI Design', 'Branding', 'Graphic Design', 'Animation'],
     '/project-icon-ricchia.jpg',
     "Website redesign for the Apulian restaurant 'Ricchia', focusing on a more contemporary design, with a strong emphasis in illustration and animations.",
@@ -40,7 +40,7 @@ const ricchiaPr = new ProjectData(
 const casaDaSuiteWebsitePr = new ProjectData(
     'Casa da Suite',
     'A new fresh look focused on clarity.',
-    '·  2024',
+    '2024',
     ['Web Design', 'UX-UI Design', 'Branding'],
     '/project-icon-casa-da-suite.jpg',
     "Website redesign for Casa da Suite, a short-rent company based on Milan that holds a diverse portfolio of structures in the area. One of the main goals of the redesign was to create a new filtered database to customize future marketing strategies.",
@@ -53,7 +53,7 @@ const casaDaSuiteWebsitePr = new ProjectData(
 const naturallyPr = new ProjectData(
     'Naturally App',
     'Customizable cosmetics for every skin type.',
-    '·  2025',
+    '2025',
     ['UX-UI Design', 'Mobile', 'Graphic Design', 'Branding'],
     '/project-icon-naturally.jpg',
     "Naturally is a DIY natural cosmetics app, created with the idea of customization and socialization. The goal of Naturally is to give the user the power to create and customize natural cosmetics, regardless of its initial skill and knowledge on the field.",
@@ -66,7 +66,7 @@ const naturallyPr = new ProjectData(
 const aranginoDeliveryPr = new ProjectData(
     "Arangino's Delivery",
     "The new delivery service for Milan's hottest arancini.",
-    '·  2025',
+    '2025',
     ['Web Design', 'Web Development', 'Graphic Design', 'Animation'],
     '/project-icon-arangino.jpg',
     "One-pager created for the Street Food 'Arangino' as a B2B model to offer catering and food services for events in the Milan's area.",
@@ -79,7 +79,7 @@ const aranginoDeliveryPr = new ProjectData(
 const aranginoSocialPr = new ProjectData(
     "Arangino's Social Media",
     "Milan's new arancini and cannoli.",
-    '·  2024-2025',
+    '2024-2025',
     ['Graphic Design'],
     '/project-icon-arangino.jpg',
     'info',
@@ -92,7 +92,7 @@ const aranginoSocialPr = new ProjectData(
 const fraschiniWebsitePr = new ProjectData (
     "Residence Fraschini's Website",
     'A booking plaftorm based on flexibility.',
-    '·  2024',
+    '2024',
     ['Web Design', 'UX-UI Design', 'Mobile', 'Branding', 'Graphic Design'],
     '/project-icon-fraschini.jpg',
     "I was comissioned to design the logo and website for 'Residence Fraschini', a new structure in Milan with over 160 different apartments. It offers both long and short terms solutions, making it flexible for all sorts of clients.",
@@ -105,7 +105,7 @@ const fraschiniWebsitePr = new ProjectData (
 const marinellaGraphicPr = new ProjectData(
     "La Marinella Loano",
     "One of Loano's most iconic places, revisited.",
-    '·  2024-2025',
+    '2024-2025',
     ['Graphic Design'],
     '/project-icon-marinella.jpg',
     'info',
@@ -118,7 +118,7 @@ const marinellaGraphicPr = new ProjectData(
 const jabonariumGraphicPr = new ProjectData(
     "Jabonarium",
     'Natural cosmetics, for everyone.',
-    '·  2021-2024',
+    '2021-2024',
     ['Graphic Design'],
     '/project-icon-jabonarium.jpg',
     'info',

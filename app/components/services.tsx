@@ -1,7 +1,7 @@
 import ProjectTitle from "./projectTitle"
 import {ArrowLeft, X, Eye, EyeOff} from 'lucide-react'
 import { useState, useEffect } from 'react'
-import { motion } from "motion/react"
+import { motion, AnimatePresence } from "motion/react"
 
 export default function Services() {
 
@@ -39,7 +39,7 @@ export default function Services() {
                 animate={isVisible1 ? "open" : "close"}
                 variants={{
                     open: {
-                        height: "30vh",
+                        height: "fit-content",
                     },
                     close: {
                         height: "10vh"
@@ -51,7 +51,7 @@ export default function Services() {
                 whileTap={{scale: 0.99}}
                 className={isVisible1 ? "service-box-active" : "service-box"}>
                     <div id="service-title" className={isVisible1 ? "service-title-active" : "service-title"}>
-                        <h2 className="text-h3">Web Design</h2>
+                        <h2 className="text-h5 md:text-h3">Web Design</h2>
                         <div id="service-title-arrow">
                             {!isVisible1 &&
                             <ArrowLeft size='24'/>
@@ -103,7 +103,7 @@ export default function Services() {
                 animate={isVisible2 ? "open" : "close"}
                 variants={{
                     open: {
-                        height: "30vh",
+                        height: "fit-content",
                     },
                     close: {
                         height: "10vh"
@@ -115,7 +115,7 @@ export default function Services() {
                 whileTap={{scale: 0.99}}
                 className={isVisible2 ? "service-box-active" : "service-box"}>
                     <div id="service-title" className={isVisible2 ? "service-title-active" : "service-title"}>
-                        <h2 className="text-h3">Graphic Design</h2>
+                        <h2 className="text-h5 md:text-h3">Graphic Design</h2>
                         <div id="service-title-arrow">
                             {!isVisible2 &&
                             <ArrowLeft size='24'/>
@@ -164,7 +164,7 @@ export default function Services() {
                 animate={isVisible3 ? "open" : "close"}
                 variants={{
                     open: {
-                        height: "30vh",
+                        height: "fit-content",
                     },
                     close: {
                         height: "10vh"
@@ -176,7 +176,7 @@ export default function Services() {
                 whileTap={{scale: 0.99}}
                 className={isVisible3 ? "service-box-active" : "service-box"}>
                     <div id="service-title" className={isVisible3 ? "service-title-active" : "service-title"}>
-                        <h2 className="text-h3">Prototyping & Animation</h2>
+                        <h2 className="text-h5 md:text-h3">Prototyping & Animation</h2>
                         <div id="service-title-arrow">
                             {!isVisible3 &&
                             <ArrowLeft size='24'/>

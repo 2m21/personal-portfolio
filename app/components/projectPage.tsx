@@ -57,7 +57,7 @@ export default function ProjectPage(project: any) {
                         </div>
                         <p className="make-text-gray">{project.description}</p>
                     </div>
-                    <div className="flex flex-col gap-3">
+                    <div className="hidden md:flex flex-col gap-3">
                         <div className="flex flex-row gap-2 pl-4 pt-4 items-center">
                             <Frame size="16" color={project.theme ? mainColorDark : mainColorLight}/>
                             <p className="make-dark-text">Made with</p>
