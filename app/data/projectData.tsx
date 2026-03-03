@@ -28,7 +28,7 @@ const ricchiaPr = new ProjectData(
     'Ricchia',
     'Giving a stronger identify by redesining the website.',
     '2025',
-    ['Web Design', 'Web Development', 'UX-UI Design', 'Branding', 'Graphic Design', 'Animation'],
+    ['Web Design', 'Web Development', 'UX-UI Design', 'Animation'],
     '/project-icon-ricchia.jpg',
     "Website redesign for the Apulian restaurant 'Ricchia', focusing on a more contemporary design, with a strong emphasis in illustration and animations.",
     ['/projects-shots/ricchia-shots/ricchia-shot-1.jpg', '/projects-shots/ricchia-shots/ricchia-shot-2.jpg', '/projects-shots/ricchia-shots/ricchia-shot-3.jpg', '/projects-shots/ricchia-shots/ricchia-shot-4.jpg', '/projects-shots/ricchia-shots/ricchia-shot-5.jpg'],
@@ -41,7 +41,7 @@ const casaDaSuiteWebsitePr = new ProjectData(
     'Casa da Suite',
     'A new fresh look focused on clarity.',
     '2024',
-    ['Web Design', 'UX-UI Design', 'Branding'],
+    ['Web Design', 'UX-UI Design'],
     '/project-icon-casa-da-suite.jpg',
     "Website redesign for Casa da Suite, a short-rent company based on Milan that holds a diverse portfolio of structures in the area. One of the main goals of the redesign was to create a new filtered database to customize future marketing strategies.",
     ['/projects-shots/casadasuite-website-shots/casadasuite-website-shot-1.jpg', '/projects-shots/casadasuite-website-shots/casadasuite-website-shot-2.jpg', '/projects-shots/casadasuite-website-shots/casadasuite-website-shot-3.jpg', '/projects-shots/casadasuite-website-shots/casadasuite-website-shot-4.jpg', '/projects-shots/casadasuite-website-shots/casadasuite-website-shot-5.jpg', '/projects-shots/casadasuite-website-shots/casadasuite-website-shot-6.jpg'],
@@ -51,7 +51,7 @@ const casaDaSuiteWebsitePr = new ProjectData(
 );
 
 const naturallyPr = new ProjectData(
-    'Naturally App',
+    'Naturally',
     'Customizable cosmetics for every skin type.',
     '2025',
     ['UX-UI Design', 'Mobile', 'Graphic Design', 'Branding'],
@@ -64,10 +64,10 @@ const naturallyPr = new ProjectData(
 );
 
 const aranginoDeliveryPr = new ProjectData(
-    "Arangino's Delivery",
+    "Arangino",
     "The new delivery service for Milan's hottest arancini.",
     '2025',
-    ['Web Design', 'Web Development', 'Graphic Design', 'Animation'],
+    ['Web Design', 'Web Development', 'Animation'],
     '/project-icon-arangino.jpg',
     "One-pager created for the Street Food 'Arangino' as a B2B model to offer catering and food services for events in the Milan's area.",
     ['/projects-shots/arangino-website-shots/arangino-shot-1.jpg', '/projects-shots/arangino-website-shots/arangino-shot-2.jpg', '/projects-shots/arangino-website-shots/arangino-shot-3.jpg'],
@@ -76,55 +76,16 @@ const aranginoDeliveryPr = new ProjectData(
     false,
 );
 
-const aranginoSocialPr = new ProjectData(
-    "Arangino's Social Media",
-    "Milan's new arancini and cannoli.",
-    '2024-2025',
-    ['Graphic Design'],
-    '/project-icon-arangino.jpg',
-    'info',
-    ['imgs source'],
-    ["Desc"],
-    ["Illustrator", "Photoshop"],
-    false,
-);
-
 const fraschiniWebsitePr = new ProjectData (
-    "Residence Fraschini's Website",
+    "Residence Fraschini",
     'A booking plaftorm based on flexibility.',
     '2024',
-    ['Web Design', 'UX-UI Design', 'Mobile', 'Branding', 'Graphic Design'],
+    ['Web Design', 'UX-UI Design', 'Branding', 'Graphic Design'],
     '/project-icon-fraschini.jpg',
     "I was comissioned to design the logo and website for 'Residence Fraschini', a new structure in Milan with over 160 different apartments. It offers both long and short terms solutions, making it flexible for all sorts of clients.",
     ['/projects-shots/fraschini-shots/fraschini-shot-1.jpg', '/projects-shots/fraschini-shots/fraschini-shot-2.jpg', '/projects-shots/fraschini-shots/fraschini-shot-3.jpg', '/projects-shots/fraschini-shots/fraschini-shot-4.jpg', '/projects-shots/fraschini-shots/fraschini-shot-5.jpg', '/projects-shots/fraschini-shots/fraschini-shot-6.jpg'],
     ["Homepage: Desktop & Mobile", "Homepage: Desktop", "From left to right: Homepage: Mobile, Search: Mobile & Product Page: Mobile", "Business Cards with the custom branding", "Exterior advertisement for the residence", "Search page: Desktop"],
     ["Figma", "Illustrator", "Photoshop"],
-    false,
-);
-
-const marinellaGraphicPr = new ProjectData(
-    "La Marinella Loano",
-    "One of Loano's most iconic places, revisited.",
-    '2024-2025',
-    ['Graphic Design'],
-    '/project-icon-marinella.jpg',
-    'info',
-    ['imgs source'],
-    ["Desc"],
-    ["Illustrator"],
-    false,
-);
-
-const jabonariumGraphicPr = new ProjectData(
-    "Jabonarium",
-    'Natural cosmetics, for everyone.',
-    '2021-2024',
-    ['Graphic Design'],
-    '/project-icon-jabonarium.jpg',
-    'info',
-    ['imgs source'],
-    ["Desc"],
-    ["Illustrator", "Photoshop", "InDesign"],
     false,
 );
 

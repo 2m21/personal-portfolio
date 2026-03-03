@@ -1,17 +1,17 @@
 'use client'
+import "./globals.css";
 import Lenis from 'lenis';
 import { useEffect } from 'react';
-import Header from "./components/header";
 import { useTheme } from "./hooks/useTheme";
-import { projectData } from './data/projectData';
-import Projects from "./components/projectList";
+import Header from "./components/header";
 import Hero from "./components/hero";
-import NewProjectToast from "./components/newProjectToast";
 import ParallaxGallery from './components/parallaxGallery';
 import AutoScrollBar from './components/autoScrollBar';
 import Footer from './components/footer';
 import Loader from './components/loader';
-import Services from './components/services';
+import ProjectSection from './components/projectSection';
+import SectionTitle from './visual-components/sectionTitle';
+import Toast from './visual-components/toast';
 
 export default function Home() {
   
@@ -32,11 +32,11 @@ export default function Home() {
         <Loader/>
         <Header theme={isDarkTheme} toggleDark={onToggleDark} toggleLight={onToggleLight}/>
         <Hero theme={isDarkTheme}/>
-        <ParallaxGallery theme={isDarkTheme}/>
         <AutoScrollBar theme={isDarkTheme}/>
-        <Projects theme={isDarkTheme}/>
-        <Services/>
-        <NewProjectToast theme={isDarkTheme} img={projectData[0].img} name={projectData[0].name} description={projectData[0].description} info={projectData[0].info} data={projectData[0].data} filters={projectData[0].filters} shots={projectData[0].shots} programs={projectData[0].programs} shotsDescription={projectData[0].shotsDescription}/>
+        <SectionTitle id="projects" text={["Recent", "Projects"]}/>
+        <ProjectSection theme={isDarkTheme}/>
+        <ParallaxGallery/>
+        <Toast title="No cookies today!" text="This site doesn't use cookies" icon="Cookie" theme={isDarkTheme}/>
         <Footer/>
       </main>
     </>

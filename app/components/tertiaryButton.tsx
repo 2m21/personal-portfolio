@@ -6,8 +6,8 @@ export default function TertiaryButton(props: any) {
     return (
         <motion.button
             className={props.inverse ? 'button-tertiary-inverse' : 'button-tertiary'}
-            whileHover={{ y: -2 }}
-            whileTap={{ scale: 0.9 }}
+            whileTap={{ scale: 0.97 }}
+            transition={{duration: 0.1}}
             >
                 <p>{props.text}</p>
         </motion.button>

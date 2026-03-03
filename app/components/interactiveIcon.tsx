@@ -1,5 +1,5 @@
 import { motion } from "motion/react"
-import { ArrowRight, ArrowLeft, X, ArrowUpRight, ArrowUp, ArrowDown, ChevronsLeftRightEllipsis, Sun, Moon, Star } from 'lucide-react'
+import { Maximize2, Minimize2, ArrowRight, ArrowLeft, X, ArrowUpRight, ArrowUp, ArrowDown, ChevronsLeftRightEllipsis, Sun, Moon, Star } from 'lucide-react'
 
 function InteractiveIcon(props :any) {
 
@@ -18,13 +18,12 @@ function InteractiveIcon(props :any) {
             return "squared-icon";
         } else if (props.inverse === true && props.rounded === false){
             return "squared-icon-inverse";
-        }
+    }
     }
 
     return (
         <motion.div
         className={selectClass()}
-        whileHover={{ y: -3 }}
         whileTap={{ scale: 0.9 }}
         >
             {props.type === 'ArrowRight' && (
@@ -65,6 +64,14 @@ function InteractiveIcon(props :any) {
             }
             {props.type === 'Star' && (
                 <Star size={props.small ? smallSize : mediumSize} color={props.theme ? mainColorDark : mainColorLight}/>
+            )
+            }
+            {props.type === 'Maximize' && (
+                <Maximize2 size={props.small ? smallSize : mediumSize} color={props.theme ? mainColorDark : mainColorLight}/>
+            )
+            }
+            {props.type === 'Minimize' && (
+                <Minimize2 size={props.small ? smallSize : mediumSize} color={props.theme ? mainColorDark : mainColorLight}/>
             )
             }
         </motion.div>

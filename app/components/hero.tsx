@@ -1,23 +1,40 @@
 import "../globals.css";
 import MainButton from "./mainButton";
 import TertiaryButton from "./tertiaryButton";
+import BackgroundGrid from "../visual-components/backgroundGrid";
+import SpecialBadge from "./specialBadge";
 
 function Hero(props: any) {
 
-    return (
-        <div className='flex flex-col w-full items-left justify-center md:justify-end h-screen pl-[3vw] md:pl-12 pr-[20vw] md:pr-[50vw] md:pb-12 gap-4 hero-background'>  
+    const programs : string[] =['React', 'Next.js', 'Wordpress', 'Wix Studio', 'Magento']; 
+    const title : string[] = ["Hi!", "I'm", "Marcos,", "I", "design", "&", "develop", "digital", "experiences."];
 
-            <h1 className="title">Designing & Developing <span className="title-special">since 2017</span></h1>
-            <p><span className="make-dark-text">Hi! I’m Marcos,</span> I design and develop things on the internet.</p>
+    return (
+    <div className="relative top-0 flex hero-background overflow-hidden">
+        <BackgroundGrid/>
+        <div className='flex flex-col w-full items-start justify-center h-screen px[3vw] md:px-[14vw] gap-8'>  
+            <div className="flex flex-wrap gap-[0.7vw]">
+                {title.map((word, i) => {
+                return <h1 key={i} className="title z-2">{word}</h1>
+            })}
+            </div>
+            <div className="z-2 flex gap-3 items-center">
+                <ul className="flex gap-3">
+                    {programs.map((p, i) => {
+                        return <li key={i}><SpecialBadge text={p}/></li>
+                    })}
+                </ul>
+            </div>
             <div className="flex flew-row gap-3 items-center">
-                <a href='#projects'>
-                    <MainButton theme={props.theme} text='Latest projects' icon='ArrowDown'/>
+                <a className="z-2" href='#projects'>
+                    <MainButton theme={props.theme} text='Recent projects' icon='ArrowDown'/>
                 </a>
-                <a href="#about">
-                    <TertiaryButton inverse={false} text='About'/>
+                <a className="z-2" href="https://github.com/2m21" target="_blank">
+                    <TertiaryButton inverse={false} text='GitHub'/>
                 </a>
             </div>
         </div>
+    </div>
     );
 }
 

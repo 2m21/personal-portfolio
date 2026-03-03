@@ -1,4 +1,4 @@
-import InteractiveIcon from './interactiveIcon';
+const keywords :string[] = ["Web Design", "UX & UI Design", "Interactive Design", "Web Development", "Graphic Design", "Animation", "Branding"];
 
 export default function AutoScrollBar(props: any) {
 
@@ -6,126 +6,26 @@ export default function AutoScrollBar(props: any) {
     <main>
         <div className="auto-scroll-bar">
             <ul>
-                <li>WEB DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowLeft' small={false}/>
-                </li>
-                <li>UX & UI DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowLeft'small={false}/>
-                </li>
-                <li>INTERACTIVE DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowLeft'small={false}/>
-                </li>
-                <li>WEB DEVELOPMENT</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowLeft'small={false}/>
-                </li>
-                <li>BRANDING</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowLeft'small={false}/>
-                </li>
-                <li>GRAPHIC DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowLeft'small={false}/>
-                </li>
-                <li>ANIMATION</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowLeft'small={false}/>
-                </li>
+                {keywords.map((keyword, i) => {
+                    return <li className='scroll-bar-keyword' key={i}>{keyword}</li>
+                })}
             </ul>
             <ul aria-hidden>
-                <li>WEB DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>UX & UI DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>INTERACTIVE DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>WEB DEVELOPMENT</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>BRANDING</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>GRAPHIC DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>ANIMATION</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
+                {keywords.map((keyword, i) => {
+                    return <li className='scroll-bar-keyword' key={i}>{keyword}</li>
+                })}
             </ul>
         </div>
         <div className="auto-scroll-bar-inverse">
             <ul>
-                <li>WEB DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>UX & UI DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>INTERACTIVE DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>WEB DEVELOPMENT</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>BRANDING</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>GRAPHIC DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>ANIMATION</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
+                {keywords.map((keyword, i) => {
+                    return <li className='scroll-bar-keyword' key={i}>{keyword}</li>
+                })}
             </ul>
             <ul aria-hidden>
-                <li>WEB DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>UX & UI DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>INTERACTIVE DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>WEB DEVELOPMENT</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>BRANDING</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>GRAPHIC DESIGN</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
-                <li>ANIMATION</li>
-                <li>
-                    <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type='ArrowRight'small={false}/>
-                </li>
+                {keywords.map((keyword, i) => {
+                    return <li className='scroll-bar-keyword' key={i}>{keyword}</li>
+                })}
             </ul>
         </div>
     </main>

@@ -30,8 +30,8 @@ export default function Loader() {
             initial={{y: 0}}
             animate={isExiting ? {y: -1000}: {y: 0}}
             transition={{
-                duration: 0.5,
-                scale: {type: "spring", visualDuration: 0.4, bounce: 0.7, stiffness: 800},
+                duration: 1,
+                ease: [0.15, 0.18, 0.13, 1],
             }}
             style={{
                 position: 'fixed',
@@ -51,7 +51,7 @@ export default function Loader() {
                     scale: {type: "spring", visualDuration: 0.2, bounce: 0.6},
                 }}
                 >
-                    <img className="h-12" src='/new-logo-white.svg'/>
+                    <img className="h-12" src='/new-logo-black.svg'/>
                 </motion.div>
             </motion.div>
         </>

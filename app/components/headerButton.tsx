@@ -7,8 +7,8 @@ export default function HeaderButton(props: any) {
     return (
         <motion.button
             className='button-header'
-            whileHover={{ y: -2 }}
-            whileTap={{ scale: 0.9 }}
+            whileTap={{ scale: 0.97 }}
+            transition={{duration: 0.1}}
             >
                 <p className="make-dark-text-inverse">{props.text}</p>
                 <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type={props.icon} small={true}/>

@@ -6,10 +6,10 @@ export default function MainButton(props: any) {
 
     return (
         <motion.button
-            className='button-main'
-            whileHover={{ y: -2 }}
-            whileTap={{ scale: 0.9 }}
-            >
+        className='button-main'
+        whileTap={{scale: 0.97}}
+        transition={{duration: 0.1}}
+        >
                 <p className="make-dark-text-inverse">{props.text}</p>
                 <InteractiveIcon inverse={false} rounded={false} theme={props.theme} type={props.icon} small={false}/>
         </motion.button>
